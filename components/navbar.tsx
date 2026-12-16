@@ -34,13 +34,11 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-16">
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
-              <Image
-                src="/images/claryon-logo.jpg"
-                alt="Claryon Group"
-                width={120}
-                height={40}
-                className="h-10 w-auto"
-              />
+              <span className="flex items-baseline gap-1.5" aria-label="Claryon Group home">
+                <span className="font-serif text-[26px] font-bold tracking-tight text-secondary-900">Claryon</span>
+                <span className="h-2 w-2 rounded-full bg-primary-600" aria-hidden="true" />
+                <span className="hidden text-[11px] font-semibold uppercase tracking-[0.22em] text-secondary-500 sm:inline">Group</span>
+              </span>
             </Link>
           </div>
 

@@ -40,13 +40,11 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-8">
           <div className="lg:col-span-2">
-            <Image
-              src="/images/claryon-logo.jpg"
-              alt="Claryon Group"
-              width={150}
-              height={50}
-              className="h-12 w-auto mb-4 brightness-0 invert"
-            />
+            <div className="mb-4 flex items-baseline gap-1.5">
+              <span className="font-serif text-3xl font-bold tracking-tight text-white">Claryon</span>
+              <span className="h-2 w-2 rounded-full bg-primary-400" aria-hidden="true" />
+              <span className="text-[11px] font-semibold uppercase tracking-[0.22em] text-secondary-400">Group</span>
+            </div>
             <p className="text-secondary-300 mb-6 max-w-md">
               Strategic consulting for modern businesses. We help organizations transform, grow, and achieve sustainable
               success through expert guidance and innovative solutions.
